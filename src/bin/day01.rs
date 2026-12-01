@@ -6,7 +6,7 @@ use std::collections::HashMap;
 fn main() {
     let mut value_counts: HashMap<i64, i64> = HashMap::new();
 
-    if let Ok(lines) = utils::read_lines("../../data/inputs/day01.txt") {
+    if let Ok(lines) = utils::read_lines("data/inputs/day01.txt") {
         for line in lines {
             let row_value: i64 = line.unwrap().parse().unwrap();
             value_counts
